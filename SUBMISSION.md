@@ -55,7 +55,7 @@ The project is set up and run in **JetBrains WebStorm**. The repository includes
 
 ## Accomplishments that we're proud of
 
-* One gesture, no tutorial, and the lesson still lands: after one bad round, players start looking at doorways instead of open floor.
+* One gesture and no tutorial, yet the reveal shows exactly why a duel was lost, down to the degree, so the lesson is visible after a single round.
 * The game and the tests share the same simulation code, so balance changes are checked, not guessed.
 * It runs anywhere a browser runs, offline, with nothing to install.
 
