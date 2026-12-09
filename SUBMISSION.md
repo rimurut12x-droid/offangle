@@ -4,7 +4,7 @@ Category: **Category 3, Event Mini Game**
 
 * Play: https://rimurut12x-droid.github.io/offangle/
 * Code: https://github.com/rimurut12x-droid/offangle (MIT)
-* Video: _YouTube link goes here_
+* Video: https://youtu.be/m4MR-GLh0Pw
 
 ## Tagline
 

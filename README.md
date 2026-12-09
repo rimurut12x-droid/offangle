@@ -4,6 +4,8 @@
 
 Play: **https://rimurut12x-droid.github.io/offangle/** (works on a touch screen, a laptop trackpad or a mouse)
 
+Demo video (1:16): https://youtu.be/m4MR-GLh0Pw
+
 Built for the Cloud9 x JetBrains "Sky's the Limit" Hackathon 2026, Category 3 (Event Mini Game).
 
 ## The idea
