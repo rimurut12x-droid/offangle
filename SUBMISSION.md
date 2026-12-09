@@ -37,7 +37,7 @@ Built for the booth:
 
 Plain JavaScript modules and a single canvas, no framework and no build step.
 
-* `sim.js` generates rounds from a seed and simulates the duels at 120 Hz. For each attacker it finds the first moment of line of sight (segment against wall rectangles), then compares the defender's shot time (0.12 s when pre-aimed, otherwise 0.18 s reaction plus turning at 300°/s) with the attacker's reaction time. The defender takes duels one at a time, so two attackers arriving together is a real threat.
+* `sim.js` generates rounds from a seed and simulates the duels at 120 Hz. For each attacker it finds the first moment of line of sight (segment against wall rectangles), then compares the defender's shot time (0.12 s when pre-aimed, otherwise 0.18 s reaction plus turning at 300 degrees per second) with the attacker's reaction time. The defender takes duels one at a time, so two attackers arriving together is a real threat.
 * `render.js` draws the map, a view cone ray-cast so it stops at walls, playback and the reveal at a fixed 1280 x 800 logical size scaled to any screen.
 * `main.js` runs the screens (attract, setup, play, reveal, initials, leaderboard), touch, mouse and keyboard input, and idle timers.
 * Sound effects are synthesized with Web Audio, so there are no audio files.
