@@ -60,6 +60,10 @@ npm test
 
 They check that every attacker route avoids walls, every standing zone has room, seeded courses are deterministic, and the duel rules hold (pre-aimed wins, facing away loses, scores stay in bounds).
 
+## Built with WebStorm
+
+The project is developed and run in JetBrains WebStorm. The committed `.idea/` folder holds the project setup and a shared `test` run configuration (npm `test`, Node's built-in test runner), and the game is served during development by WebStorm's built-in web server (`localhost:63342/offangle/index.html`), so there is no local tooling to install beyond the IDE and Node.
+
 ## How it works
 
 * `src/sim.js`: round generation from a seed and the duel simulation. It steps the round at 120 Hz, finds the first moment each attacker has line of sight, then compares the defender's shot time (pre-aim 0.12 s, otherwise 0.18 s reaction plus turning at 300°/s) with the attacker's reaction (0.27 to 0.35 s). The defender handles duels one at a time, so two attackers arriving together is a real threat. Pure functions, no DOM, so the tests run the same code the game does.
