@@ -6,3 +6,5 @@ video/out/
 # WebStorm: share project config, keep personal workspace state local
 .idea/workspace.xml
 .idea/shelf/
+video/public/frames/
+video/public/vo/
