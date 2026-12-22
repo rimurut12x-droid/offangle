@@ -446,6 +446,7 @@ function drawPlay() {
   drawPlayback(ctx, r, game.result, game.t);
   hud(`Round ${game.roundIndex + 1}  ·  ${r.map.name}`);
   const res = game.result;
+  if (!res) return;
   const shown = res.duels.filter((d) => d.won && d.shotAt < res.deathAt && game.t >= d.shotAt).length;
   footer(`${shown} / ${r.attackers.length} down`, C.text);
 }
