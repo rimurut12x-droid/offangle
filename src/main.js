@@ -311,6 +311,7 @@ function update(dt) {
     case 'play': {
       game.t += dt;
       const r = game.result;
+      if (!r) return;
       r.duels.forEach((d, i) => {
         const key = `s${i}`;
         if (game.t >= d.seenAt && !game.played.has(key)) { game.played.add(key); sfx.spot(); }
