@@ -452,7 +452,10 @@ function drawPlay() {
 }
 
 function drawRevealScreen() {
-  const r = game.round, res = game.result;
+  const r = game.round;
+  if (!r) return;
+  const res = game.result;
+  if (!res) return;
   drawMap(ctx, r.map);
   drawReveal(ctx, r, res);
   hud(`Round ${game.roundIndex + 1} result`);
