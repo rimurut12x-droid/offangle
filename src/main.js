@@ -441,6 +441,7 @@ function drawSetup() {
 
 function drawPlay() {
   const r = game.round;
+  if (!r) return;
   drawMap(ctx, r.map);
   drawPlayback(ctx, r, game.result, game.t);
   hud(`Round ${game.roundIndex + 1}  ·  ${r.map.name}`);
