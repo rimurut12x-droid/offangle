@@ -412,6 +412,7 @@ function drawStaff() {
 
 function drawSetup() {
   const r = game.round;
+  if (!r) return;
   drawMap(ctx, r.map, { zone: true, pulse: game.clock });
   drawEntries(ctx, r, game.clock);
   if (game.pos) drawDefender(ctx, game.pos, game.heading, { walls: r.map.walls });
@@ -438,6 +439,7 @@ function drawSetup() {
 }
 
 function drawPlay() {
+  if (!game.round) return;
   const r = game.round;
   drawMap(ctx, r.map);
   drawPlayback(ctx, r, game.result, game.t);
@@ -449,6 +451,7 @@ function drawPlay() {
 
 function drawRevealScreen() {
   const r = game.round, res = game.result;
+  if (!res) return;
   drawMap(ctx, r.map);
   drawReveal(ctx, r, res);
   hud(`Round ${game.roundIndex + 1} result`);
