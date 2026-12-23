@@ -412,6 +412,7 @@ function drawStaff() {
 
 function drawSetup() {
   const r = game.round;
+  if (!r) return;
   drawMap(ctx, r.map, { zone: true, pulse: game.clock });
   drawEntries(ctx, r, game.clock);
   if (game.pos) drawDefender(ctx, game.pos, game.heading, { walls: r.map.walls });
