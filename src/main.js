@@ -439,6 +439,7 @@ function drawSetup() {
 }
 
 function drawPlay() {
+  if (!game.round) return;
   const r = game.round;
   drawMap(ctx, r.map);
   drawPlayback(ctx, r, game.result, game.t);
